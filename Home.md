@@ -1,0 +1,1 @@
+Jutils(will be renamed to JRepo at some point) this project is intended to make using aspnet core and mongodb easier by implementing the repository pattern into mongodb and c# you can read about the repository pattern [Here](https://deviq.com/repository-pattern/)
